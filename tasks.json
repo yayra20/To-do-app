@@ -1,0 +1,4 @@
+[
+  { "name": "Learn JavaScript", "completed": true },
+  { "name": "Learn TypeScript", "completed": false }
+]
